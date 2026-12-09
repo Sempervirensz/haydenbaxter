@@ -22,6 +22,7 @@ export const PUBLIC_ROUTES = [
   "/emerging-tech-builds/cortex",
   "/emerging-tech-builds/atomic-os",
   "/emerging-tech-builds/casebrief",
+  "/emerging-tech-builds/procurebridge",
   "/blog",
   "/resume",
   "/privacy",

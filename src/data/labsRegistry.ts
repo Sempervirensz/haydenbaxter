@@ -22,6 +22,7 @@ export const LAB_GROUPS: LabGroup[] = [
       { label: "↳ AtomicOS", path: "/emerging-tech-builds/atomic-os" },
       { label: "↳ CaseBrief", path: "/emerging-tech-builds/casebrief" },
       { label: "↳ Cortex", path: "/emerging-tech-builds/cortex" },
+      { label: "↳ ProcureBridge", path: "/emerging-tech-builds/procurebridge" },
       { label: "Composer (admin)", path: "/admin/compose" },
     ],
   },

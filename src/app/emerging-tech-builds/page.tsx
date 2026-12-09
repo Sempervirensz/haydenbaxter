@@ -8,13 +8,14 @@ import { collectionPageGraph } from "@/data/schema";
 import { notFound } from "next/navigation";
 
 const DESCRIPTION =
-  "AI systems Hayden Baxter has designed and built to solve real business problems, including Cortex, AtomicOS, and CaseBrief.";
+  "AI systems Hayden Baxter has designed and built to solve real business problems, including Cortex, AtomicOS, CaseBrief, and ProcureBridge.";
 
 // Only the projects that have their own detail route are listed as parts.
 const PROJECT_PAGES = [
   { path: "/emerging-tech-builds/cortex", name: "Cortex" },
   { path: "/emerging-tech-builds/atomic-os", name: "AtomicOS" },
   { path: "/emerging-tech-builds/casebrief", name: "CaseBrief" },
+  { path: "/emerging-tech-builds/procurebridge", name: "ProcureBridge" },
 ];
 
 export const metadata: Metadata = {
