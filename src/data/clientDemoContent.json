@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "pageTitle": "ProcureBridge sample for The Hartford",
+    "preparedFor": "Prepared for The Hartford",
+    "disclaimer": "Independent demo by Hayden Baxter. Not affiliated with or endorsed by The Hartford.",
+    "sampleNote": "Everything here is sample data. The request, suppliers, prices and KPI figures are fictional and are not measured results."
+  },
+  "hero": {
+    "headline": "Three buying jobs AI can take on now, with the buyer in control.",
+    "sub": "A short, clickable sample of ProcureBridge. One purchase moves through three steps, and each step has one measure that shows whether it is working.",
+    "points": [
+      "The AI drafts. The buyer approves.",
+      "Nothing is sent to a supplier without a person reviewing it.",
+      "Every extracted value can be checked against the supplier's own words."
+    ]
+  },
+  "purchase": {
+    "label": "The sample purchase",
+    "title": "Print and mail service for claim letters",
+    "summary": "Claims Operations wants to replace the supplier that prints and mails letters to policyholders. The request arrives as a short email.",
+    "facts": [
+      { "label": "Requested by", "value": "Claims Operations" },
+      { "label": "Category", "value": "Print and mail services" },
+      { "label": "Spend today", "value": "About $25,300 a month" }
+    ]
+  },
+  "steps": [
+    { "id": "clarify", "name": "Purchase request clarifier", "short": "Clarify the request" },
+    { "id": "compare", "name": "Quote comparison", "short": "Compare the quotes" },
+    { "id": "follow-up", "name": "Supplier follow-up drafter", "short": "Follow up on gaps" }
+  ],
+  "clarify": {
+    "lead": "A vague request costs days of email before a buyer can ask suppliers for a price. The clarifier reads the request, checks it against the fields a quote needs, and drafts the missing questions in one round.",
+    "kpi": {
+      "name": "Time to RFQ-ready request",
+      "measure": "Time from request received to buyer-approved requirements.",
+      "beforeLabel": "By email, today",
+      "before": "4 days",
+      "afterLabel": "With the clarifier",
+      "after": "40 min"
+    },
+    "request": {
+      "from": "Dana Whitlow, Claims Operations",
+      "subject": "Need a new vendor for claim letters",
+      "body": "Hi, we need a new vendor to print and mail our claim letters. The current one keeps missing deadlines. We need this soon. Budget is about what we pay now. Thanks, Dana"
+    },
+    "fields": [
+      {
+        "label": "What is being bought",
+        "found": "Print and mail of claim letters"
+      },
+      {
+        "label": "Reason for the change",
+        "found": "Current supplier misses deadlines"
+      },
+      {
+        "label": "Monthly volume",
+        "found": null,
+        "question": "About how many letters do you send in a normal month, and in your busiest month?",
+        "answer": "About 55,000 a month. Up to 80,000 after a major storm.",
+        "value": "55,000 letters a month, peaks to 80,000"
+      },
+      {
+        "label": "Turnaround needed",
+        "found": null,
+        "question": "How quickly must a letter be in the mail after you send the file?",
+        "answer": "Within 2 business days. Some letters have legal deadlines.",
+        "value": "In the mail within 2 business days"
+      },
+      {
+        "label": "Start date",
+        "found": null,
+        "hint": "The request says \"soon\"",
+        "question": "What date does the new supplier need to be live?",
+        "answer": "Our contract ends March 31, so live by March 1 to overlap.",
+        "value": "Live by March 1, 2027"
+      },
+      {
+        "label": "Budget",
+        "found": null,
+        "hint": "The request says \"about what we pay now\"",
+        "question": "What do you pay per letter today, and is that a hard limit?",
+        "answer": "About $0.46 a letter before postage. We cannot go above that.",
+        "value": "At or below $0.46 per letter, before postage"
+      },
+      {
+        "label": "Data in the letters",
+        "found": null,
+        "question": "Do the letters contain personal or health information?",
+        "answer": "Yes. Names, addresses, claim numbers and sometimes medical details.",
+        "value": "Personal and health data. Supplier needs a current SOC 2 Type II report."
+      },
+      {
+        "label": "Contract length",
+        "found": null,
+        "question": "How long a contract do you want?",
+        "answer": "Two years, with an option to renew.",
+        "value": "24 months with a renewal option"
+      }
+    ],
+    "doneNote": "The request is ready to send to suppliers. One round of questions, one buyer approval."
+  },
+  "compare": {
+    "lead": "Three suppliers answer in three formats. Lining them up by hand is slow, and small differences in terms are easy to miss. The tool reads each quote into one table and flags what is missing or does not match the request.",
+    "kpi": {
+      "name": "Extraction accuracy",
+      "measure": "Share of AI-extracted prices, quantities, dates and terms the buyer confirms without correction.",
+      "beforeLabel": "First test run",
+      "before": "89%",
+      "afterLabel": "After tuning on buyer corrections",
+      "after": "96%"
+    },
+    "suppliers": [
+      {
+        "id": "a",
+        "name": "Ardenmoor Mail Works",
+        "format": "PDF proposal, 6 pages",
+        "excerpt": "Pricing is based on 55,000 letters per month. Unit price: $0.42 per letter (print, fold, insert). Postage billed at cost. One-time setup: $4,500 per production site (two sites). Standard turnaround: two (2) business days. Initial term: thirty-six (36) months. No monthly minimum. SOC 2 Type II report dated August 2026 available under NDA. Payment terms: Net 45."
+      },
+      {
+        "id": "b",
+        "name": "Quillfield Document Services",
+        "format": "Spreadsheet",
+        "excerpt": "Volume basis: 55,000 | Per piece: 0.38 | Min monthly: 30,000 pcs | TAT: 3 BD | Setup: waived | Term: 24 mo | Security: SOC 2 in progress | Terms: N60"
+      },
+      {
+        "id": "c",
+        "name": "Tessaly Print Group",
+        "format": "Email reply",
+        "excerpt": "Happy to quote. Based on 40,000 letters a month we can do $0.45 each including setup, with 2-day turnaround guaranteed. Postage at cost with no markup. No monthly minimum. 24-month agreement. We hold SOC 2 Type II (renewed June 2026). Net 60."
+      }
+    ],
+    "rows": [
+      { "label": "Price per letter", "cells": [{ "v": "$0.42" }, { "v": "$0.38" }, { "v": "$0.45" }] },
+      {
+        "label": "Volume the price is based on",
+        "cells": [
+          { "v": "55,000 a month" },
+          { "v": "55,000 a month" },
+          { "v": "40,000 a month", "flag": "conflict", "note": "Request is for 55,000" }
+        ]
+      },
+      {
+        "label": "Postage",
+        "cells": [
+          { "v": "At cost" },
+          { "v": "Not stated", "flag": "gap", "note": "Missing from the quote" },
+          { "v": "At cost, no markup" }
+        ]
+      },
+      {
+        "label": "Setup fee",
+        "cells": [
+          {
+            "v": "$4,500",
+            "check": {
+              "source": "One-time setup: $4,500 per production site (two sites).",
+              "why": "The quote says per site, and there are two sites.",
+              "corrected": "$9,000"
+            }
+          },
+          { "v": "Waived" },
+          { "v": "Included" }
+        ]
+      },
+      {
+        "label": "Turnaround",
+        "cells": [
+          { "v": "2 business days" },
+          { "v": "3 business days", "flag": "conflict", "note": "Request needs 2" },
+          { "v": "2 business days, guaranteed" }
+        ]
+      },
+      {
+        "label": "Contract length",
+        "cells": [
+          { "v": "36 months", "flag": "conflict", "note": "Request is for 24" },
+          { "v": "24 months" },
+          { "v": "24 months" }
+        ]
+      },
+      {
+        "label": "Security report",
+        "cells": [
+          { "v": "SOC 2 Type II, Aug 2026" },
+          { "v": "In progress, no date", "flag": "gap", "note": "No report to review" },
+          { "v": "SOC 2 Type II, Jun 2026" }
+        ]
+      },
+      { "label": "Monthly minimum", "cells": [{ "v": "None" }, { "v": "30,000 letters" }, { "v": "None" }] },
+      { "label": "Payment terms", "cells": [{ "v": "Net 45" }, { "v": "Net 60" }, { "v": "Net 60" }] }
+    ],
+    "costRow": {
+      "label": "Monthly cost at 55,000 letters",
+      "note": "Calculated from the quoted price. Not an extracted value.",
+      "cells": ["$23,100", "$20,900", "$24,750"]
+    },
+    "doneNote": "One value corrected by the buyer and the rest confirmed. Five differences are flagged for follow-up."
+  },
+  "followUp": {
+    "lead": "Flagged gaps often sit until the decision meeting, and then the buyer chooses with open questions. The drafter turns each flag into a clear question for the supplier. The buyer edits and approves each one.",
+    "kpi": {
+      "name": "Resolution rate",
+      "measure": "Share of flagged questions answered before the decision.",
+      "beforeLabel": "Typical today",
+      "before": "40%",
+      "afterLabel": "With drafted follow-ups",
+      "after": "80%"
+    },
+    "sendNote": "This demo does not send email. In the real tool, the buyer sends each approved question from their own mailbox.",
+    "questions": [
+      {
+        "supplier": "Ardenmoor Mail Works",
+        "topic": "Contract length",
+        "draft": "Thank you for your proposal. Our request asked for a 24-month term, and your proposal is based on 36 months. Can you confirm your price per letter on a 24-month term with an option to renew?",
+        "reply": "Yes. On a 24-month term the price is $0.43 per letter. All other terms stay the same."
+      },
+      {
+        "supplier": "Quillfield Document Services",
+        "topic": "Postage",
+        "draft": "Your quote does not say how postage is billed. Is postage passed through at cost, or is there a markup or handling fee?",
+        "reply": "Postage is passed through at cost with no markup."
+      },
+      {
+        "supplier": "Quillfield Document Services",
+        "topic": "Turnaround",
+        "draft": "We need letters in the mail within 2 business days, and your quote shows 3. Can you commit to 2 business days, and does that change your price?",
+        "reply": "We can commit to 2 business days at $0.40 per letter."
+      },
+      {
+        "supplier": "Quillfield Document Services",
+        "topic": "Security report",
+        "draft": "These letters contain personal and health information. Your quote lists SOC 2 as in progress. When do you expect your Type II report, and what can you share with us today?",
+        "reply": null
+      },
+      {
+        "supplier": "Tessaly Print Group",
+        "topic": "Volume",
+        "draft": "Your price is based on 40,000 letters a month. Our volume is about 55,000 a month, with peaks up to 80,000. Can you requote at 55,000?",
+        "reply": "At 55,000 letters a month the price is $0.43 per letter. Setup is still included."
+      }
+    ],
+    "noReply": "No reply before the decision date.",
+    "decision": {
+      "title": "What the buyer sees at the decision",
+      "baseline": "Spend today is about $25,300 a month ($0.46 a letter).",
+      "columns": ["Supplier", "Price per letter", "Monthly cost", "Against today", "Still open"],
+      "rows": [
+        ["Ardenmoor Mail Works", "$0.43", "$23,650", "$1,650 less a month", "Nothing open. One-time setup of $9,000."],
+        ["Quillfield Document Services", "$0.40", "$22,000", "$3,300 less a month", "Security report not confirmed."],
+        ["Tessaly Print Group", "$0.43", "$23,650", "$1,650 less a month", "Nothing open."]
+      ],
+      "note": "The lowest price still has an open security question. The tool does not pick a winner. It makes sure the buyer decides with that in plain view."
+    },
+    "doneNote": "Four of five questions were answered before the decision. The one still open is shown as a risk."
+  },
+  "close": {
+    "title": "How I would run this as a pilot",
+    "body": "Pick one category and one buying team. Record the three measures for a month before the tools are switched on, then for a month after. Keep a tool only if its measure moves.",
+    "about": "ProcureBridge is a working prototype I built to test where AI helps a procurement team. This page is a scripted sample made for this conversation.",
+    "links": [
+      { "label": "About ProcureBridge", "href": "/emerging-tech-builds/procurebridge" },
+      { "label": "My resume", "href": "/resume" }
+    ],
+    "signoff": "Hayden Baxter"
+  },
+  "kpiNote": "Sample figures from this demo, not measured results."
+}
