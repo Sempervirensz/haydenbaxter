@@ -63,6 +63,7 @@ const ETB_ROUTES: Record<string, string> = {
   atomicos: "/emerging-tech-builds/atomic-os",
   casebrief: "/emerging-tech-builds/casebrief",
   cortex: "/emerging-tech-builds/cortex",
+  procurebridge: "/emerging-tech-builds/procurebridge",
 };
 
 export interface ShelfItem {

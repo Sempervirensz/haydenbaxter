@@ -5,6 +5,7 @@
 import { ATOMICOS_DEMO } from "@/data/atomicosDemo";
 import { CASEBRIEF_DEMO } from "@/data/casebriefDemo";
 import { CORTEX_DEMO } from "@/data/cortexDemo";
+import { PROCUREBRIDGE_DEMO } from "@/data/procurebridgeDemo";
 
 // ---- Shared base ----
 
@@ -489,28 +490,29 @@ export const WORK_SCREENS: WorkScreen[] = [
         {
           id: "procurebridge",
           name: "ProcureBridge",
-          status: "In Development",
+          status: "Working Prototype",
           category: "Supply Chain Apps",
           oneLiner:
             "Procurement intelligence that evaluates suppliers and standardizes sourcing decisions.",
           bullets: [
-            "Scores suppliers on a common evaluation model",
-            "Unifies fragmented purchasing data into comparable sourcing calls",
-            "Delivers decision support inside the buyer's existing workflow",
+            "Scores bids on weighted price, lead time and quality criteria",
+            "Builds supplier report cards from deliveries and logged problems",
+            "Flags where spend, sourcing and contract renewals need attention",
           ],
-          tags: ["Procurement", "Sourcing", "Decision Support"],
-          screenshot: "",
-          comingSoon: true,
-          previewLabel: "In Development",
-          detailFooter: "In development.",
-          systemSnapshot: [
-            "Workflow centered on supplier comparison and sourcing decisions",
-            "Model unifies vendor docs, pricing, and risk signals",
-            "Evaluation logic and data model defined; interface in build",
-          ],
-          completenessScore: 35,
-          technicalScore: 62,
-          recencyScore: 78,
+          tags: ["Supplier Evaluation", "Award Scenarios", "Supplier Risk"],
+          screenshot: "/assets/procurebridge-demo/procurebridge-bid-comparison.webp",
+          completenessScore: 76,
+          technicalScore: 84,
+          recencyScore: 99,
+          panel: {
+            meta: "Supply Chain Apps",
+            hook: "Choose suppliers on the full picture, not just the lowest price.",
+            description:
+              "ProcureBridge is a sourcing workbench for a single procurement manager. It brings spend, bids, supplier delivery records and contracts into one place, scores every supplier on the same model, and shows the facts behind each ranking, warning and renewal call.",
+            cta: "Explore ProcureBridge",
+          },
+          keepFullSummary: true,
+          demo: PROCUREBRIDGE_DEMO,
           mark: {
             src: "/assets/procurebridge-mark.webp",
             alt: "ProcureBridge embroidered globe-and-bridge mark",

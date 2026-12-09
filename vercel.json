@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/ai-roadmap",
+      "destination": "/ai-roadmap.html"
+    }
+  ],
   "redirects": [
     {
       "source": "/cd-disc-final.png",

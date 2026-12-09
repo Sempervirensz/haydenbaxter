@@ -16,6 +16,7 @@ export const ETB_DETAIL_ROUTES: Record<string, string> = {
   casebrief: "/emerging-tech-builds/casebrief",
   atomicos: "/emerging-tech-builds/atomic-os",
   cortex: "/emerging-tech-builds/cortex",
+  procurebridge: "/emerging-tech-builds/procurebridge",
 };
 
 function ProjectCTA({ project, label }: { project: ETBProject; label?: string }) {

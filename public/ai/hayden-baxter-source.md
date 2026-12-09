@@ -1,6 +1,6 @@
 # Hayden Baxter
 
-Generated from HaydenBaxter.com source content on 2026-10-15. Hayden-Baxter-Resume-2026.pdf is the authoritative professional source; site content and older records are secondary and must not override conflicting resume facts. Regenerate this file after changing public site content.
+Generated from HaydenBaxter.com source content on 2026-12-09. Hayden-Baxter-Resume-2026.pdf is the authoritative professional source; site content and older records are secondary and must not override conflicting resume facts. Regenerate this file after changing public site content.
 
 ## Authoritative Resume
 
@@ -49,8 +49,9 @@ The medium keeps changing. The instinct doesn’t: figure out how the pieces fit
 - Second Brain
 - Connected Research
 - Source-to-Publishing
-- Sourcing
-- Decision Support
+- Supplier Evaluation
+- Award Scenarios
+- Supplier Risk
 - Agentic Workflows
 - Tooling
 - Orchestration
@@ -58,6 +59,7 @@ The medium keeps changing. The instinct doesn’t: figure out how the pieces fit
 - AI Ops
 - Scoping
 - Prioritization
+- Decision Support
 - Prototype
 - MVP
 - UX
@@ -85,7 +87,7 @@ Selected AI/product work:
 - AtomicOS (Production; Personal OS) An operating system built for better habits, better days, and an extraordinary life. Proof points: Daily check-ins capture energy, focus, and execution signals; One dashboard for routines, priorities, and operating patterns; Behavior data structured to drive an AI coaching layer Tags: Natural-Language Tracking, Behavior Analytics, Privacy-First Design Source URL: https://www.haydenbaxter.com/emerging-tech-builds/atomic-os
 - CaseBrief (Production; Case Intelligence) Understand the full story of an injury, so every client’s case is built with care. Proof points: Turns scattered medical records into a clear injury narrative; Flags referenced records that are missing from the file; Keeps every conclusion tied to its source document and page Tags: Case Narrative, Missing-Record Detection, Source-Backed Review Source URL: https://www.haydenbaxter.com/emerging-tech-builds/casebrief
 - Cortex (Production; Editorial Brain) Find the signal. Grade the evidence. Publish the truth. Proof points: Brings sources, notes, claims, topic maps, and drafts into one connected system; Reasons across the whole knowledge base and keeps answers tied to sources; Turns structured research into defensible, publishable work Tags: Second Brain, Connected Research, Source-to-Publishing Source URL: https://www.haydenbaxter.com/emerging-tech-builds/cortex
-- ProcureBridge (In Development; Supply Chain Apps) Procurement intelligence that evaluates suppliers and standardizes sourcing decisions. Proof points: Scores suppliers on a common evaluation model; Unifies fragmented purchasing data into comparable sourcing calls; Delivers decision support inside the buyer's existing workflow Tags: Procurement, Sourcing, Decision Support
+- ProcureBridge (Working Prototype; Supply Chain Apps) Procurement intelligence that evaluates suppliers and standardizes sourcing decisions. Proof points: Scores bids on weighted price, lead time and quality criteria; Builds supplier report cards from deliveries and logged problems; Flags where spend, sourcing and contract renewals need attention Tags: Supplier Evaluation, Award Scenarios, Supplier Risk Source URL: https://www.haydenbaxter.com/emerging-tech-builds/procurebridge
 - OpenClaw (In Development; R&D) Open-ended agentic workflows that turn rough ideas into usable tools. Proof points: Agentic blocks run research, build, and iteration loops; Orchestration layer drives fast idea-to-output cycles; Repeatable structure carries across every run Tags: Agentic Workflows, Tooling, Orchestration
 
 Graduate work:
@@ -149,7 +151,7 @@ Open to: Investors, Pilot partners, Customers, Strategic collaborators
 - AtomicOS (Production; Personal OS) An operating system built for better habits, better days, and an extraordinary life. Proof points: Daily check-ins capture energy, focus, and execution signals; One dashboard for routines, priorities, and operating patterns; Behavior data structured to drive an AI coaching layer Tags: Natural-Language Tracking, Behavior Analytics, Privacy-First Design Source URL: https://www.haydenbaxter.com/emerging-tech-builds/atomic-os
 - CaseBrief (Production; Case Intelligence) Understand the full story of an injury, so every client’s case is built with care. Proof points: Turns scattered medical records into a clear injury narrative; Flags referenced records that are missing from the file; Keeps every conclusion tied to its source document and page Tags: Case Narrative, Missing-Record Detection, Source-Backed Review Source URL: https://www.haydenbaxter.com/emerging-tech-builds/casebrief
 - Cortex (Production; Editorial Brain) Find the signal. Grade the evidence. Publish the truth. Proof points: Brings sources, notes, claims, topic maps, and drafts into one connected system; Reasons across the whole knowledge base and keeps answers tied to sources; Turns structured research into defensible, publishable work Tags: Second Brain, Connected Research, Source-to-Publishing Source URL: https://www.haydenbaxter.com/emerging-tech-builds/cortex
-- ProcureBridge (In Development; Supply Chain Apps) Procurement intelligence that evaluates suppliers and standardizes sourcing decisions. Proof points: Scores suppliers on a common evaluation model; Unifies fragmented purchasing data into comparable sourcing calls; Delivers decision support inside the buyer's existing workflow Tags: Procurement, Sourcing, Decision Support
+- ProcureBridge (Working Prototype; Supply Chain Apps) Procurement intelligence that evaluates suppliers and standardizes sourcing decisions. Proof points: Scores bids on weighted price, lead time and quality criteria; Builds supplier report cards from deliveries and logged problems; Flags where spend, sourcing and contract renewals need attention Tags: Supplier Evaluation, Award Scenarios, Supplier Risk Source URL: https://www.haydenbaxter.com/emerging-tech-builds/procurebridge
 - OpenClaw (In Development; R&D) Open-ended agentic workflows that turn rough ideas into usable tools. Proof points: Agentic blocks run research, build, and iteration loops; Orchestration layer drives fast idea-to-output cycles; Repeatable structure carries across every run Tags: Agentic Workflows, Tooling, Orchestration
 
 ## Portfolio
@@ -199,6 +201,7 @@ The site supports these tools and technical domains without positioning Hayden a
 - emerging tech builds / cortex: https://www.haydenbaxter.com/emerging-tech-builds/cortex
 - emerging tech builds / atomic os: https://www.haydenbaxter.com/emerging-tech-builds/atomic-os
 - emerging tech builds / casebrief: https://www.haydenbaxter.com/emerging-tech-builds/casebrief
+- emerging tech builds / procurebridge: https://www.haydenbaxter.com/emerging-tech-builds/procurebridge
 - Journal: https://www.haydenbaxter.com/blog
 - resume: https://www.haydenbaxter.com/resume
 - privacy: https://www.haydenbaxter.com/privacy
@@ -214,4 +217,4 @@ When public site content changes, update the relevant source data first, then ru
 
 ## Last Updated
 
-2026-10-15
+2026-12-09

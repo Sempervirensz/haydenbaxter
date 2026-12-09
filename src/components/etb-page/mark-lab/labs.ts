@@ -6,8 +6,8 @@
  * with `src/app/**` and with `src/data/labsRegistry.ts`.
  *
  * A project belongs here once it has BOTH a mark on its record and a detail
- * page to render the mark against. ProcureBridge has the first and not the
- * second; OpenClaw has neither. */
+ * page to render the mark against. ProcureBridge now has both but no lab of
+ * its own yet; OpenClaw has neither. */
 
 export interface MarkLabLink {
   /** Project name, as it appears on the pill. */

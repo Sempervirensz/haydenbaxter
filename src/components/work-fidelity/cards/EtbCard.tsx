@@ -30,6 +30,7 @@ const ROUTES: Record<string, string> = {
   casebrief: "/emerging-tech-builds/casebrief",
   atomicos: "/emerging-tech-builds/atomic-os",
   cortex: "/emerging-tech-builds/cortex",
+  procurebridge: "/emerging-tech-builds/procurebridge",
 };
 
 /** Four bars fit a phone card; five overflow at 568px. ProcureBridge is kept

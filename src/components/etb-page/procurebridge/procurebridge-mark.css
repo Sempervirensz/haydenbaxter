@@ -1,0 +1,79 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   ProcureBridge mark treatment — project-scoped art direction.
+
+   Scoped under `.pb-skin`. Shares nothing with Cortex, AtomicOS or CaseBrief.
+
+   The mark is navy and red thread on pure white (#ffffff in all four
+   corners). It keeps that ground: a white tile with a dashed stitched
+   edge, like a patch sewn onto the dark page, with the title set beside it.
+   ────────────────────────────────────────────────────────────────────────── */
+
+.pb-skin {
+  /* Mean of the blue thread pixels, sampled off the mark. */
+  --pb-navy: #3a5471;
+  --pb-paper: #ffffff;
+}
+
+.pb-hero--patch {
+  gap: 18px;
+}
+
+.pb-patch {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 3.5vw, 40px);
+}
+
+.pb-patch__tile {
+  display: block;
+  width: clamp(150px, 20vw, 232px);
+  aspect-ratio: 1;
+  border-radius: 22px;
+  background: var(--pb-paper);
+  overflow: clip;
+  /* A dashed inset line reads as the patch's stitched border. */
+  outline: 1.5px dashed rgba(58, 84, 113, 0.3);
+  outline-offset: -9px;
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+  transform: rotate(-1.5deg);
+}
+
+.pb-patch__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* The globe fills the middle ~70% of the frame; pull it in a little so the
+     tile is mostly mark, not margin. */
+  transform: scale(1.16);
+}
+
+.pb-patch__text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* The kicker picks up the thread's navy, lifted to read on black. */
+.pb-hero--patch .etb-page__category {
+  color: rgba(146, 174, 222, 0.78);
+}
+
+/* ── Narrow ───────────────────────────────────────────────────────────────
+   Stacked: the patch sits above the title, a size that still leaves the
+   name on one line at 320px. */
+
+@media (max-width: 560px) {
+  .pb-patch {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .pb-patch__tile {
+    width: clamp(132px, 42vw, 176px);
+  }
+}
+
+/* Entirely static: no hover, no motion, nothing to reduce. */

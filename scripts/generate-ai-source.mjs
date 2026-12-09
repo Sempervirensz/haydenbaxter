@@ -129,6 +129,7 @@ const projectRoutes = {
   atomicos: "/emerging-tech-builds/atomic-os",
   casebrief: "/emerging-tech-builds/casebrief",
   cortex: "/emerging-tech-builds/cortex",
+  procurebridge: "/emerging-tech-builds/procurebridge",
 };
 
 const journalRoutes = journal.BLOG_POSTS.map((post) => `/blog/${post.slug}`);
@@ -336,6 +337,7 @@ const llms = [
   `- Cortex: ${absoluteUrl("/emerging-tech-builds/cortex")}`,
   `- AtomicOS: ${absoluteUrl("/emerging-tech-builds/atomic-os")}`,
   `- CaseBrief: ${absoluteUrl("/emerging-tech-builds/casebrief")}`,
+  `- ProcureBridge: ${absoluteUrl("/emerging-tech-builds/procurebridge")}`,
   `- Journal: ${absoluteUrl("/blog")}`,
   "",
   `Canonical AI-readable source: ${absoluteUrl("/ai/hayden-baxter-source.md")}`,
