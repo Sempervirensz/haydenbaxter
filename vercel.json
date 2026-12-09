@@ -2,14 +2,19 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/assistant-director-procurement-ai-automation-innovation-sample",
-      "destination": "/assistant-director-procurement-ai-automation-innovation-sample.html"
+      "source": "/hartford-assistant-director-procurement-ai-automation-innovation-sample",
+      "destination": "/hartford-assistant-director-procurement-ai-automation-innovation-sample.html"
     }
   ],
   "redirects": [
     {
       "source": "/ai-roadmap",
-      "destination": "/assistant-director-procurement-ai-automation-innovation-sample",
+      "destination": "/hartford-assistant-director-procurement-ai-automation-innovation-sample",
+      "permanent": false
+    },
+    {
+      "source": "/assistant-director-procurement-ai-automation-innovation-sample",
+      "destination": "/hartford-assistant-director-procurement-ai-automation-innovation-sample",
       "permanent": false
     },
 
