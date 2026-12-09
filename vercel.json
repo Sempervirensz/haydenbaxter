@@ -2,11 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/ai-roadmap",
-      "destination": "/ai-roadmap.html"
+      "source": "/assistant-director-procurement-ai-automation-innovation-sample",
+      "destination": "/assistant-director-procurement-ai-automation-innovation-sample.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/ai-roadmap",
+      "destination": "/assistant-director-procurement-ai-automation-innovation-sample",
+      "permanent": false
+    },
+
     {
       "source": "/cd-disc-final.png",
       "destination": "/images/portfolio/hayden-baxter-work-portfolio-cd.png",
