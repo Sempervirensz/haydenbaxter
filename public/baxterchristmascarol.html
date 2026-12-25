@@ -324,15 +324,16 @@ a{color:var(--gold)}
 </section>
 
 <style>
-.plants{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
-.plant{background:rgba(8,36,27,.75);border:2px solid rgba(239,193,87,.5);border-radius:10px;padding:18px 16px;display:flex;flex-direction:column;gap:8px;text-align:center}
-.plant svg{width:100%;height:210px}
+.plants{display:grid;grid-template-columns:repeat(4,296px);justify-content:space-between}
+.plant{background:rgba(8,36,27,.85);border:4px solid var(--gold);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-align:center;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.plant img{display:block;width:100%;height:auto}
+.plant div{padding:14px 12px 16px;display:flex;flex-direction:column;gap:8px}
 .plant h3{font:400 44px/1 var(--story);margin:0;color:var(--gold)}
-.plant p{font:400 23px/1.3 var(--plain);color:var(--mint)}
+.plant p{font:400 23px/1.3 var(--plain);color:var(--mint);min-height:2.6em;text-wrap:balance}
 </style>
-<section class="slide" data-post data-fanfare style="gap:22px;padding-top:60px">
+<section class="slide" data-post data-fanfare style="gap:22px;padding-top:52px;padding-bottom:68px">
   <div class="eyebrow in">Meet them</div>
-  <h2 class="in" style="--d:.3;font-size:80px">The plant children.</h2>
+  <h2 class="in" style="--d:.3;font-size:72px">The plant children.</h2>
   <div class="plants in" id="plants" style="--d:.8"></div>
   <p class="sub in" style="--d:1.2;font-size:34px">Each one needs the right light, water, and warmth to grow. Please take one home only if your place can give it that. Hayden will tell you what yours needs.</p>
 </section>
@@ -352,13 +353,12 @@ a{color:var(--gold)}
 </footer>
 
 <script>
-// ---- Edit the plants here. Change names and notes freely. Five fit the screen best. ----
+// ---- Edit the plants here. Change names and notes freely. Four fit the screen best. ----
 const PLANTS = [
-  {name:"Tiny Tim", kind:0, note:"Small now. Big plans."},
-  {name:"Marley", kind:1, note:"Trails a few roots behind him."},
-  {name:"Fezziwig", kind:0, note:"Throws a new leaf like a party."},
-  {name:"Belle", kind:2, note:"The pretty one. Knows it."},
-  {name:"Ebenezer", kind:1, note:"Grumpy until watered."}
+  {name:"Tiny Tim", img:"/images/baxter-christmas-carol/plant-arrowhead.jpg", alt:"A small plant with one big arrow-shaped leaf, tied to a bamboo stake in a terracotta pot", note:"Small now. Big plans."},
+  {name:"Marley", img:"/images/baxter-christmas-carol/plant-philodendron.jpg", alt:"A heartleaf philodendron trailing out of a terracotta pot", note:"Trails a few roots behind him."},
+  {name:"Belle", img:"/images/baxter-christmas-carol/plant-monstera.jpg", alt:"A Thai Constellation monstera with cream-speckled leaves", note:"The pretty one. Knows it."},
+  {name:"Ebenezer", img:"/images/baxter-christmas-carol/plant-pothos.jpg", alt:"A golden pothos climbing a bamboo stake in a terracotta pot", note:"Grumpy until watered."}
 ];
 
 const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -382,22 +382,8 @@ addEventListener('resize', fit); fit();
     if (!reduce) requestAnimationFrame(draw); }
   requestAnimationFrame(draw); })();
 
-// monstera leaf
-let leafN = 0;
-function leaf(seed, kind) {
-  const id = 'lf' + (leafN++); let s = seed * 9301 + 49297;
-  const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
-  const cuts = `<polygon points="-5,66 58,86 -5,82"/><polygon points="-5,108 60,116 -5,124"/><polygon points="8,152 68,146 18,168"/>
-    <ellipse cx="72" cy="68" rx="8" ry="4" transform="rotate(-25 72 68)"/><ellipse cx="76" cy="103" rx="9" ry="4" transform="rotate(-12 76 103)"/><ellipse cx="81" cy="134" rx="8" ry="4" transform="rotate(10 81 134)"/>`;
-  let spots = '';
-  if (!kind) for (let k = 0; k < 34; k++) { const big = r() < .2;
-    spots += `<ellipse cx="${(r()*200).toFixed(0)}" cy="${(r()*220).toFixed(0)}" rx="${(big ? 12+r()*16 : 2+r()*6).toFixed(1)}" ry="${(big ? 6+r()*10 : 1.5+r()*4).toFixed(1)}" transform="rotate(${(r()*180).toFixed(0)} 100 110)" fill="#f4edd3" opacity="${(.55+r()*.45).toFixed(2)}"/>`; }
-  const outline = kind === 1 ? 'M100 14C40 60 40 160 100 212C160 160 160 60 100 14Z' : 'M100 30C70 0 10 20 12 90C14 150 60 190 100 212C140 190 186 150 188 90C190 20 130 0 100 30Z';
-  const holes = kind ? '' : `<g fill="#000">${cuts}<g transform="translate(200 0) scale(-1 1)">${cuts}</g></g>`;
-  return `<svg viewBox="0 0 200 220" aria-hidden="true"><defs><mask id="${id}"><path d="${outline}" fill="#fff"/>${holes}</mask></defs>
-  <g mask="url(#${id})"><rect width="200" height="220" fill="${kind === 2 ? '#4b9a63' : kind === 1 ? '#266b3c' : '#2f7a47'}"/>${spots}<path d="M100 20V208M100 70L40 52M100 70L160 52M100 104L30 100M100 104L170 100M100 138L44 142M100 138L156 142M100 170L70 180M100 170L130 180" stroke="#1d4a2a" stroke-width="2" fill="none"/></g></svg>`;
-}
-$('#plants').innerHTML = PLANTS.map((p, k) => `<article class="plant">${leaf(k * 7 + 2, p.kind)}<h3>${p.name}</h3><p>${p.note}</p></article>`).join('');
+// plant cards
+$('#plants').innerHTML = PLANTS.map(p => `<article class="plant"><img src="${p.img}" width="288" height="360" alt="${p.alt}"><div><h3>${p.name}</h3><p>${p.note}</p></div></article>`).join('');
 
 // sound
 let ac, master, muted = false;
