@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<!-- Private, unlisted family page: /baxterchristmascarol. Not linked from nav, footer or sitemap.
+     To remove: delete this file, public/images/baxter-christmas-carol/, the rewrite in vercel.json,
+     and the entry in NON_PUBLIC_PREFIXES (src/data/site.ts). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Baxter Christmas carol</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IM+Fell+DW+Pica:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Plan: a fixed 1600x900 stage scaled to fit any TV. One slide at a time. Victorian print type for the story, plain sans for instructions. Single festive theme by choice. */
+:root{--pine:#0f3d2e;--night:#08241b;--snow:#fbf6ea;--mint:#b8dcc8;--berry:#e0423c;--gold:#efc157;
+--story:"IM Fell DW Pica","Hoefler Text",Georgia,serif;--plain:"Atkinson Hyperlegible",Verdana,sans-serif;color-scheme:dark;--s:.6}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(ellipse at 50% 30%,var(--pine) 0,var(--night) 80%) var(--night);color:var(--snow);font:400 40px/1.35 var(--story);overflow:hidden}
+h1,h2,p{margin:0}
+h1{font:400 150px/1 var(--story);letter-spacing:-.01em}
+h2{font:400 96px/1.05 var(--story);text-wrap:balance}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.in{animation:rise .9s both;animation-delay:calc(var(--d,0)*1s)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform:translate(-50%,-50%) scale(var(--s));cursor:pointer}
+.slide{position:absolute;inset:0;padding:80px 120px 120px;display:none;flex-direction:column;justify-content:center;gap:30px}
+.slide.on{display:flex}
+.eyebrow{font:700 26px/1 var(--plain);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.rule{width:120px;height:4px;background:var(--berry);border:0;margin:0}
+.sub{color:var(--mint);font-style:italic}
+.center{align-items:center;text-align:center}
+</style>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+
+<main id="stage">
+
+<!-- Title -->
+<section class="slide on center">
+  <div class="eyebrow in">Hayden Baxter presents</div>
+  <h1 class="in" style="--d:.3">A Baxter<br><i>Christmas Carol</i></h1>
+  <hr class="rule in" style="--d:.7">
+  <p class="sub in" style="--d:.9">Being a ghost story of screen time. Christmas 2026.</p>
+</section>
+
+<section class="slide center" data-chime>
+  <h2 class="in">This morning, this family will be visited by three spirits.</h2>
+  <p class="sub in" style="--d:.8">Phones down. Presents closed. Listen close.</p>
+</section>
+
+<!-- Ghosts -->
+<style>
+.spirit{display:grid;grid-template-columns:480px 1fr;gap:70px;align-items:center}
+@keyframes bob{0%,100%{transform:translateY(-10px)}50%{transform:translateY(10px)}}
+.spirit img{width:480px;height:640px;animation:bob 5s ease-in-out infinite;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%)}
+.spirit div{display:flex;flex-direction:column;gap:26px}
+.spirit svg{width:480px;height:640px;overflow:visible;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 0 30px rgba(251,246,234,.28))}
+.fact{gap:20px;padding-top:60px}
+.big{font:400 170px/.9 var(--story);color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.big small{font-size:.34em;letter-spacing:0;color:var(--snow);margin-left:.2em}
+.fact p{max-width:1320px;font-size:37px;line-height:1.32}
+.fact b{color:var(--gold);font-weight:400}
+.src{position:absolute;left:120px;right:120px;bottom:70px;font:400 24px/1.3 var(--plain);color:var(--mint)}
+</style>
+
+<section class="slide" data-chime>
+  <div class="spirit"><img class="in" src="/images/baxter-christmas-carol/ghost1.jpg" width="480" height="640" alt="A caricature ghost of a little blond boy in a striped nightcap holding a candle">
+  <div><div class="eyebrow in" style="--d:.3">The first spirit</div><h2 class="in" style="--d:.5">The Ghost of Screen Time Past</h2><p class="sub in" style="--d:.9">How we got here.</p></div></div>
+</section>
+
+<section class="slide fact">
+  <div class="eyebrow in">Every single day</div>
+  <div class="big in" style="--d:.3">200,000<small>lifetimes</small></div>
+  <p class="in" style="--d:.8">You know how videos and posts never run out, no matter how far you scroll? A man named Aza Raskin invented that in 2006. Before him, every page had a bottom.</p>
+  <p class="in" style="--d:1.4">He did the math on how much time his invention eats. Add up everyone's scrolling for just one day and it equals <b>200,000 whole human lives</b>. He says he is sorry he made it.</p>
+  <div class="src">Source: Aza Raskin, inventor of infinite scroll. The figure is his own estimate. He testified to his regret at the 2026 Meta trial in New Mexico.</div>
+</section>
+
+<section class="slide" data-chime>
+  <div class="spirit"><img class="in" src="/images/baxter-christmas-carol/ghost2.jpg" width="480" height="640" alt="A caricature ghost of a curly-haired little girl in a holly crown and green scarf">
+  <div><div class="eyebrow in" style="--d:.3">The second spirit</div><h2 class="in" style="--d:.5">The Ghost of Screen Time Present</h2><p class="sub in" style="--d:.9">Where the hours go.</p></div></div>
+</section>
+
+<section class="slide fact">
+  <div class="eyebrow in">How often we pick it up</div>
+  <div class="big in" style="--d:.3">186<small>times a day</small></div>
+  <p class="in" style="--d:.8">That is how many times the average American checks their phone in one day. While you are awake, that is <b>once every five minutes</b>.</p>
+  <p class="in" style="--d:1.4">Imagine someone tapping you on the shoulder every five minutes, all day long, even at dinner. That is what our phones do. And we let them.</p>
+  <div class="src">Source: Reviews.org, Cell Phone Usage Stats 2026. Consumer survey.</div>
+</section>
+
+<section class="slide fact">
+  <div class="eyebrow in">What each look costs</div>
+  <div class="big in" style="--d:.3">47<small>seconds</small></div>
+  <p class="in" style="--d:.8">A scientist named Gloria Mark has timed people on screens for twenty years. Back in 2004 we could stick with one thing for two and a half minutes. Today we last <b>47 seconds</b> before we jump to something else.</p>
+  <p class="in" style="--d:1.4">And once you get pulled away, it can take <b>almost half an hour</b> for your brain to get back to what it was doing.</p>
+  <div class="src">Source: Gloria Mark, University of California, Irvine. Twenty years of attention research.</div>
+</section>
+
+<section class="slide fact">
+  <div class="eyebrow in">What it adds up to</div>
+  <div class="big in" style="--d:.3">45<small>days a year</small></div>
+  <p class="in" style="--d:.8">Americans spend more than three hours a day on their phones. Three hours does not sound like a lot.</p>
+  <p class="in" style="--d:1.4">But add up a whole year and it is 1,095 hours. That is <b>45 days</b> of looking at a phone without stopping to sleep or eat. Like picking it up this morning and not looking up until February.</p>
+  <div class="src">Source: Reviews.org, Cell Phone Usage Stats 2026. The yearly total is our own arithmetic: 3 hours x 365 days.</div>
+</section>
+
+<section class="slide" data-chime>
+  <div class="spirit"><img class="in" src="/images/baxter-christmas-carol/ghost3.jpg" width="480" height="640" alt="A caricature ghost of a girl with a side ponytail, in a purple cape, holding a lantern under a star">
+  <div><div class="eyebrow in" style="--d:.3">The third spirit</div><h2 class="in" style="--d:.5">The Ghost of Screen Time Yet to Come</h2><p class="sub in" style="--d:.9">This one brings good news.</p></div></div>
+</section>
+
+<section class="slide fact">
+  <div class="eyebrow in">The good news</div>
+  <div class="big in" style="--d:.3">2&frac12;<small>hours back, every day</small></div>
+  <p class="in" style="--d:.8">In 2025, scientists asked 467 people to block the internet on their phones for two weeks. They could still call and text.</p>
+  <p class="in" style="--d:1.4">Their phone time dropped by half. Each person got back <b>two and a half hours every day</b>. And 9 out of 10 of them felt better or could pay attention better. Over a year, that is about 39 extra days.</p>
+  <div class="src">Source: Castelo et al., PNAS Nexus, 2025. Randomized controlled trial. The yearly total is our own arithmetic: 153 minutes x 365 days.</div>
+</section>
+
+<!-- The present -->
+<style>
+.gift{position:relative;width:340px;height:380px;margin:0 auto}
+.box{position:absolute;left:20px;right:20px;bottom:0;height:220px;background:var(--berry);border-radius:8px}
+.box::before,.lid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:54px;margin-left:-27px;background:var(--gold)}
+.lid{position:absolute;left:0;right:0;bottom:214px;height:70px;background:#c2332e;border-radius:8px;transition:transform 1.6s cubic-bezier(.3,1.4,.5,1);z-index:2}
+.tagdisc{position:absolute;left:50%;bottom:60px;width:170px;height:170px;margin-left:-85px;border-radius:50%;background:#14100c;border:5px solid var(--gold);box-shadow:inset 0 0 0 16px #14100c,inset 0 0 0 19px rgba(239,193,87,.7),inset 0 0 0 34px #14100c,inset 0 0 0 36px rgba(239,193,87,.5);transition:transform 1.8s .5s cubic-bezier(.3,1.3,.5,1);z-index:0}
+.box{z-index:1}
+#present.s1 .lid{transform:translate(150px,-150px) rotate(38deg)}
+#present.s1 .tagdisc{transform:translateY(-250px)}
+#present .after{display:none}#present.s1 .after{display:block}#present.s1 .before{display:none}
+</style>
+<section class="slide center" id="present" data-steps="1" data-chime>
+  <h2 class="before in">Everyone, open your present.</h2>
+  <h2 class="after">This is your tag.</h2>
+  <div class="gift in" style="--d:.5" aria-hidden="true"><div class="tagdisc"></div><div class="box"></div><div class="lid"></div></div>
+  <p class="sub before in" style="--d:.9">All together. Go.</p>
+  <p class="sub after">An off switch for your phone that does not live inside your phone.</p>
+</section>
+
+<!-- Setup -->
+<style>
+.step{display:grid;grid-template-columns:1fr 440px;gap:70px;align-items:center;font-family:var(--plain)}
+.step>div:first-child{display:flex;flex-direction:column;gap:30px}
+.step h2{font:700 78px/1.1 var(--plain)}
+.step p{font:italic 400 38px/1.4 var(--plain);color:var(--mint)}
+.num{width:400px;height:400px;border-radius:50%;border:8px solid var(--gold);display:flex;align-items:center;justify-content:center;font:700 230px/1 var(--plain);color:var(--gold);justify-self:center}
+.qr{background:#fff;border-radius:20px;padding:26px;width:440px;height:440px}
+.qr svg{width:100%;height:100%;display:block}
+.tapviz{position:relative;width:440px;height:440px}
+.tapviz .t{position:absolute;left:135px;bottom:10px;width:170px;height:170px;border-radius:50%;background:#14100c;border:5px solid var(--gold);box-shadow:inset 0 0 0 16px #14100c,inset 0 0 0 19px rgba(239,193,87,.7)}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(239,193,87,.7)}100%{box-shadow:0 0 0 60px rgba(239,193,87,0)}}
+.tapviz .t::after{content:"";position:absolute;inset:0;border-radius:50%;animation:ring 2.4s 1s infinite}
+@keyframes dip{0%,15%{transform:translateY(-70px)}45%,75%{transform:translateY(0)}100%{transform:translateY(-70px)}}
+.tapviz .p{position:absolute;left:125px;top:0;width:190px;height:300px;border-radius:28px;background:#0b1512;border:6px solid var(--snow);animation:dip 2.4s ease-in-out infinite;transform-origin:50% 100%}
+.tapviz .p::before{content:"";position:absolute;left:50%;top:14px;width:60px;height:12px;margin-left:-30px;border-radius:8px;background:var(--snow);opacity:.5}
+</style>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Before you start</div>
+    <h2>You need two things.</h2>
+    <p style="font-style:normal;color:var(--snow)">1. An iPhone running iOS 17.6 or later.<br>2. Your tag.</p>
+    <p>To check your version, open Settings, then General, then About. If you need an update, start it now.</p>
+  </div><div class="tapviz" aria-hidden="true"><div class="p"></div><div class="t"></div></div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 1 of 8</div>
+    <h2>Scan the QR code. Download Foqos.</h2>
+    <p>Open your camera and point it at the TV. Tap the link that pops up. It opens the App Store. Tap Get. The app is free.</p>
+  </div><div class="qr" id="qr" role="img" aria-label="QR code that opens Foqos on the App Store"><svg viewBox="0 0 37 37" shape-rendering="crispEdges"><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM23 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM25 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM10 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM18 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM34 11h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM33 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM28 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM33 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM4 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM3 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM33 16h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM34 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM33 19h1v1h-1zM34 19h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM23 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM33 20h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM33 21h1v1h-1zM34 21h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM33 22h1v1h-1zM34 22h1v1h-1zM2 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM20 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM32 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM26 24h1v1h-1zM31 24h1v1h-1zM33 24h1v1h-1zM2 25h1v1h-1zM4 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM2 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM32 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM18 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM20 30h1v1h-1zM23 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM33 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM30 31h1v1h-1zM31 31h1v1h-1zM33 31h1v1h-1zM34 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM15 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM11 33h1v1h-1zM14 33h1v1h-1zM15 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM21 33h1v1h-1zM22 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM30 33h1v1h-1zM31 33h1v1h-1zM32 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM10 34h1v1h-1zM11 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM19 34h1v1h-1zM20 34h1v1h-1zM21 34h1v1h-1zM24 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM28 34h1v1h-1zM29 34h1v1h-1zM33 34h1v1h-1z" fill="#000"/></svg></div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 2 of 8</div>
+    <h2>Open Foqos. Allow Screen Time access.</h2>
+    <p>Your iPhone will ask for permission. Tap Continue, then confirm with Face ID or your passcode. Foqos cannot block anything without this.</p>
+  </div><div class="num" aria-hidden="true">2</div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 3 of 8</div>
+    <h2>Create a profile. Give it a name.</h2>
+    <p>A profile is one set of apps you want locked. Start with one. You can add more later for work, bedtime, or family time.</p>
+  </div><div class="num" aria-hidden="true">3</div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 4 of 8</div>
+    <h2>Select the apps you want to block.</h2>
+    <p>You will see a list of your apps grouped by category. Check the ones that eat your time. You can pick whole categories like Social or Games.</p>
+  </div><div class="num" aria-hidden="true">4</div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 5 of 8</div>
+    <h2>Set the strategy to NFC Blocking.</h2>
+    <p>This tells Foqos to use your tag as the on and off switch. Save the profile when you are done.</p>
+  </div><div class="num" aria-hidden="true">5</div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 6 of 8</div>
+    <h2>Hold the top of your phone to the tag to start.</h2>
+    <p>Start the profile, then touch the top edge of your iPhone to the tag. Hold it still for a second. You will feel a buzz when it reads.</p>
+  </div><div class="tapviz" aria-hidden="true"><div class="p"></div><div class="t"></div></div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 7 of 8</div>
+    <h2>Open a blocked app to confirm it is locked.</h2>
+    <p>Go to your home screen and tap one of the apps you picked. You should see a blocked screen instead of the app.</p>
+  </div><div class="num" aria-hidden="true">7</div></div>
+</section>
+
+<section class="slide">
+  <div class="step"><div>
+    <div class="eyebrow">Step 8 of 8</div>
+    <h2>Hold your phone to the tag again to unlock.</h2>
+    <p>Open Foqos, tap to stop, and touch the same tag. Your apps come back. Only the tag you started with will unlock it.</p>
+  </div><div class="tapviz" aria-hidden="true"><div class="p"></div><div class="t"></div></div></div>
+</section>
+
+<!-- Credits -->
+<section class="slide center">
+  <div class="eyebrow in">The end</div>
+  <h2 class="in" style="--d:.4">Merry Christmas, every one.</h2>
+  <hr class="rule in" style="--d:1">
+  <p class="sub in" style="--d:1.2">Love, Hayden.</p>
+</section>
+
+<!-- Post credits -->
+<section class="slide center" data-post>
+  <div class="eyebrow in" style="--d:.8">One more thing</div>
+  <h2 class="in" style="--d:1.4">Hayden has an announcement.</h2>
+</section>
+
+<style>
+#plural .one{transition:color 1.2s,text-decoration-color 1.2s;text-decoration:line-through transparent 6px}
+#plural .many{color:var(--gold);display:inline-block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;transition:max-width 1.2s 1s,opacity 1.6s 1.2s}
+#plural.s1 .one{color:var(--mint);text-decoration-color:var(--berry)}
+#plural.s1 .many{max-width:6em;opacity:1}
+#plural{padding:36px 120px 70px;gap:14px}
+#plural video{width:660px;height:auto;display:block;border-radius:10px;border:5px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+@keyframes wonder{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+#plural .q{font:400 110px/1 var(--story);color:var(--gold);animation:wonder 2.6s ease-in-out infinite}
+#plural h1{font-size:66px;line-height:1.18}
+</style>
+<section class="slide center" id="plural" data-post data-steps="1">
+  <video class="in" id="famvid" src="/images/baxter-christmas-carol/family.mp4" poster="/images/baxter-christmas-carol/family.jpg" width="660" height="371" muted playsinline preload="auto" aria-label="The whole family standing together, then everyone looks down at the question mark"></video>
+  <h1 class="in" style="--d:.6">Would you make space for<br>a new <span class="one">member</span> <span class="many">members</span><br>of the family?</h1>
+  <div class="q" aria-hidden="true">?</div>
+</section>
+
+<section class="slide center" data-post data-chime>
+  <h1 class="in" style="--d:1.2">Plants.</h1>
+</section>
+
+<section class="slide center" data-post>
+  <div class="eyebrow in">Up for adoption</div>
+  <h2 class="in" style="--d:.3">The adoption fee is waived.</h2>
+  <p class="in" style="--d:.9">If you would like to welcome one into your home, you may.</p>
+</section>
+
+<style>
+.plants{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.plant{background:rgba(8,36,27,.75);border:2px solid rgba(239,193,87,.5);border-radius:10px;padding:18px 16px;display:flex;flex-direction:column;gap:8px;text-align:center}
+.plant svg{width:100%;height:210px}
+.plant h3{font:400 44px/1 var(--story);margin:0;color:var(--gold)}
+.plant p{font:400 23px/1.3 var(--plain);color:var(--mint)}
+</style>
+<section class="slide" data-post data-fanfare style="gap:22px;padding-top:60px">
+  <div class="eyebrow in">Meet them</div>
+  <h2 class="in" style="--d:.3;font-size:80px">The plant children.</h2>
+  <div class="plants in" id="plants" style="--d:.8"></div>
+  <p class="sub in" style="--d:1.2;font-size:34px">Each one needs the right light, water, and warmth to grow. Please take one home only if your place can give it that. Hayden will tell you what yours needs.</p>
+</section>
+
+</main>
+
+<style>
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;font:400 13px/1 var(--plain);color:var(--mint);z-index:5}
+#bar div{display:flex;gap:8px;align-items:center}
+#bar button{font:700 13px/1 var(--plain);letter-spacing:.08em;text-transform:uppercase;color:var(--snow);background:rgba(8,36,27,.8);border:1px solid rgba(239,193,87,.6);border-radius:4px;padding:9px 12px;cursor:pointer}
+#bar button[disabled]{opacity:.35;cursor:default}
+#next{background:var(--gold)!important;color:var(--night)!important}
+</style>
+<footer id="bar">
+  <div><span id="count">1 / 1</span><button id="snd" type="button" aria-pressed="true">Sound on</button><button id="full" type="button">Full screen</button></div>
+  <div><span>Arrow keys or space</span><button id="back" type="button">Back</button><button id="next" type="button">Next</button></div>
+</footer>
+
+<script>
+// ---- Edit the plants here. Change names and notes freely. Five fit the screen best. ----
+const PLANTS = [
+  {name:"Tiny Tim", kind:0, note:"Small now. Big plans."},
+  {name:"Marley", kind:1, note:"Trails a few roots behind him."},
+  {name:"Fezziwig", kind:0, note:"Throws a new leaf like a party."},
+  {name:"Belle", kind:2, note:"The pretty one. Knows it."},
+  {name:"Ebenezer", kind:1, note:"Grumpy until watered."}
+];
+
+const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $ = s => document.querySelector(s);
+const slides = [...document.querySelectorAll('.slide')];
+const state = {i:0, step:0};
+const reduceWait = 1200; // pause before the family looks down
+
+// fit the 1600x900 stage to the screen
+function fit() { document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1600, (innerHeight - 44) / 900)); }
+addEventListener('resize', fit); fit();
+
+// snow
+(() => { const c = $('#snow'), x = c.getContext('2d'); let W, H, flakes = [];
+  function size() { W = c.width = innerWidth; H = c.height = innerHeight; }
+  size(); addEventListener('resize', size);
+  for (let k = 0; k < 110; k++) flakes.push({x: Math.random(), y: Math.random(), r: 1 + Math.random() * 3, v: .0006 + Math.random() * .0014, w: Math.random() * 6.28});
+  function draw(t) { x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(251,246,234,.8)';
+    for (const f of flakes) { if (!reduce) { f.y += f.v; if (f.y > 1.02) { f.y = -.02; f.x = Math.random(); } }
+      x.globalAlpha = .25 + f.r / 6; x.beginPath(); x.arc((f.x + Math.sin(t / 1800 + f.w) * .01) * W, f.y * H, f.r, 0, 6.28); x.fill(); }
+    if (!reduce) requestAnimationFrame(draw); }
+  requestAnimationFrame(draw); })();
+
+// monstera leaf
+let leafN = 0;
+function leaf(seed, kind) {
+  const id = 'lf' + (leafN++); let s = seed * 9301 + 49297;
+  const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  const cuts = `<polygon points="-5,66 58,86 -5,82"/><polygon points="-5,108 60,116 -5,124"/><polygon points="8,152 68,146 18,168"/>
+    <ellipse cx="72" cy="68" rx="8" ry="4" transform="rotate(-25 72 68)"/><ellipse cx="76" cy="103" rx="9" ry="4" transform="rotate(-12 76 103)"/><ellipse cx="81" cy="134" rx="8" ry="4" transform="rotate(10 81 134)"/>`;
+  let spots = '';
+  if (!kind) for (let k = 0; k < 34; k++) { const big = r() < .2;
+    spots += `<ellipse cx="${(r()*200).toFixed(0)}" cy="${(r()*220).toFixed(0)}" rx="${(big ? 12+r()*16 : 2+r()*6).toFixed(1)}" ry="${(big ? 6+r()*10 : 1.5+r()*4).toFixed(1)}" transform="rotate(${(r()*180).toFixed(0)} 100 110)" fill="#f4edd3" opacity="${(.55+r()*.45).toFixed(2)}"/>`; }
+  const outline = kind === 1 ? 'M100 14C40 60 40 160 100 212C160 160 160 60 100 14Z' : 'M100 30C70 0 10 20 12 90C14 150 60 190 100 212C140 190 186 150 188 90C190 20 130 0 100 30Z';
+  const holes = kind ? '' : `<g fill="#000">${cuts}<g transform="translate(200 0) scale(-1 1)">${cuts}</g></g>`;
+  return `<svg viewBox="0 0 200 220" aria-hidden="true"><defs><mask id="${id}"><path d="${outline}" fill="#fff"/>${holes}</mask></defs>
+  <g mask="url(#${id})"><rect width="200" height="220" fill="${kind === 2 ? '#4b9a63' : kind === 1 ? '#266b3c' : '#2f7a47'}"/>${spots}<path d="M100 20V208M100 70L40 52M100 70L160 52M100 104L30 100M100 104L170 100M100 138L44 142M100 138L156 142M100 170L70 180M100 170L130 180" stroke="#1d4a2a" stroke-width="2" fill="none"/></g></svg>`;
+}
+$('#plants').innerHTML = PLANTS.map((p, k) => `<article class="plant">${leaf(k * 7 + 2, p.kind)}<h3>${p.name}</h3><p>${p.note}</p></article>`).join('');
+
+// sound
+let ac, master, muted = false;
+function audio() { if (ac) return true; try { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = muted ? 0 : 1; master.connect(ac.destination); return true; } catch (e) { return false; } }
+function tone(f, t, len, type, vol) { const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + .02); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+  o.connect(g); g.connect(master); o.start(t); o.stop(t + len + .05); }
+function chime() { if (!ac) return; const t = ac.currentTime; [1568, 2093, 2637].forEach((f, k) => tone(f, t + k * .09, 1.6, 'sine', .12)); }
+function fanfare() { if (!ac) return; const t = ac.currentTime; [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, k) => tone(f, t + k * .15, 1.5, 'triangle', .15)); }
+$('#snd').onclick = e => { e.stopPropagation(); muted = !muted; if (audio()) master.gain.value = muted ? 0 : 1;
+  $('#snd').textContent = muted ? 'Sound off' : 'Sound on'; $('#snd').setAttribute('aria-pressed', !muted); };
+$('#full').onclick = () => { try { (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())?.catch(() => {}); } catch (e) {} };
+
+// slides
+function render(entered) { const s = slides[state.i];
+  slides.forEach((x, k) => x.classList.toggle('on', k === state.i));
+  s.classList.toggle('s1', state.step >= 1);
+  $('#count').textContent = `${state.i + 1} / ${slides.length}`;
+  $('#back').disabled = state.i === 0; $('#next').disabled = state.i === slides.length - 1 && state.step >= (+s.dataset.steps || 0);
+  if (entered && s.id === 'plural') { const v = $('#famvid'); try { v.currentTime = 0; setTimeout(() => v.play().catch(() => {}), reduceWait); } catch (e) {} }
+  if (entered && ac) { if (s.hasAttribute('data-fanfare')) fanfare(); else if (s.hasAttribute('data-chime')) chime(); } }
+function go(i) { state.i = Math.max(0, Math.min(slides.length - 1, i)); state.step = 0; render(true); }
+function next() { if (audio() && ac.state === 'suspended') ac.resume();
+  const steps = +slides[state.i].dataset.steps || 0;
+  if (state.step < steps) { state.step++; render(false); chime(); } else if (state.i < slides.length - 1) go(state.i + 1); }
+$('#next').onclick = next;
+$('#back').onclick = () => go(state.i - 1);
+$('#stage').onclick = e => { if (!e.target.closest('a,button')) next(); };
+addEventListener('keydown', e => { if (e.target.closest('button') && (e.key === ' ' || e.key === 'Enter')) return;
+  if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); next(); }
+  if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(state.i - 1); } });
+
+const hot = window.claude?.hot;
+hot?.snapshot(() => ({i: state.i, step: state.step}));
+function start(d) { state.i = Math.min(slides.length - 1, d?.i | 0); state.step = d?.step | 0; render(true); }
+hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+</script>
+</body>
+</html>

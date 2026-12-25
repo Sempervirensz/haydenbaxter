@@ -69,6 +69,8 @@ export const NON_PUBLIC_PREFIXES = [
   "/procurebridge-preview",
   "/atomicos-preview",
   "/happybirthdaykemmerlee",
+  // Private family Christmas page: static file public/baxterchristmascarol.html.
+  "/baxterchristmascarol",
   // Hidden alternate site (unlisted, noindex). Delete with src/app/v2/.
   "/v2",
   // Temporary: the mobile load lab. Ships deliberately (it must be measured on a
